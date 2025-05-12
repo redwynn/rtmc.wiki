@@ -1,3 +1,5 @@
+*v1.2.1*
+
 **World**:
 - Only open while the Host is online.
 - Whitelisted to discord members only.
